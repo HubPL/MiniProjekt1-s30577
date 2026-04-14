@@ -1,0 +1,224 @@
+{
+  "history": {
+    "train_loss": [
+      3.5721878798111626,
+      3.467287998614104,
+      3.3902942719666855,
+      3.329479033014049,
+      3.279485685929008,
+      3.2252572536468507,
+      3.16205559398817
+    ],
+    "train_acc": [
+      0.05353260869565218,
+      0.07554347826086956,
+      0.08804347826086957,
+      0.10706521739130435,
+      0.11630434782608695,
+      0.1279891304347826,
+      0.14021739130434782
+    ],
+    "test_loss": [
+      3.5411714417760916,
+      3.463485559542519,
+      3.380197556085761,
+      3.3521166744528497,
+      3.2927673004017306,
+      3.256895711617562,
+      3.2373003245504717
+    ],
+    "test_acc": [
+      0.05778141182883619,
+      0.07331698010357046,
+      0.09157808667211774,
+      0.09403107113654947,
+      0.10057236304170074,
+      0.10575088579994549,
+      0.11910602343962932
+    ],
+    "test_macro_precision": [
+      0.028764527291059494,
+      0.05483495816588402,
+      0.0970965176820755,
+      0.08890319615602493,
+      0.10948580503463745,
+      0.09259860217571259,
+      0.12369802594184875
+    ],
+    "test_macro_recall": [
+      0.05755048990249634,
+      0.07388325035572052,
+      0.0928596630692482,
+      0.09452974796295166,
+      0.10212504863739014,
+      0.10669690370559692,
+      0.11934817582368851
+    ],
+    "test_macro_f1": [
+      0.02318236604332924,
+      0.046543847769498825,
+      0.06415344029664993,
+      0.0683308020234108,
+      0.07605096697807312,
+      0.08588293194770813,
+      0.09921812266111374
+    ]
+  },
+  "final_test_metrics": {
+    "loss": 3.2373003245504717,
+    "accuracy": 0.11910602343962932,
+    "macro_precision": 0.12369802594184875,
+    "macro_recall": 0.11934817582368851,
+    "macro_f1": 0.09921812266111374
+  },
+  "per_class_accuracy": [
+    {
+      "class_name": "Abyssinian",
+      "accuracy": 0.11224489659070969
+    },
+    {
+      "class_name": "American Bulldog",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "American Pit Bull Terrier",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "Basset Hound",
+      "accuracy": 0.07000000029802322
+    },
+    {
+      "class_name": "Beagle",
+      "accuracy": 0.029999999329447746
+    },
+    {
+      "class_name": "Bengal",
+      "accuracy": 0.2199999988079071
+    },
+    {
+      "class_name": "Birman",
+      "accuracy": 0.2800000011920929
+    },
+    {
+      "class_name": "Bombay",
+      "accuracy": 0.14772726595401764
+    },
+    {
+      "class_name": "Boxer",
+      "accuracy": 0.010101010091602802
+    },
+    {
+      "class_name": "British Shorthair",
+      "accuracy": 0.019999999552965164
+    },
+    {
+      "class_name": "Chihuahua",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "Egyptian Mau",
+      "accuracy": 0.3195876181125641
+    },
+    {
+      "class_name": "English Cocker Spaniel",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "English Setter",
+      "accuracy": 0.09000000357627869
+    },
+    {
+      "class_name": "German Shorthaired",
+      "accuracy": 0.25
+    },
+    {
+      "class_name": "Great Pyrenees",
+      "accuracy": 0.20999999344348907
+    },
+    {
+      "class_name": "Havanese",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "Japanese Chin",
+      "accuracy": 0.05000000074505806
+    },
+    {
+      "class_name": "Keeshond",
+      "accuracy": 0.1515151560306549
+    },
+    {
+      "class_name": "Leonberger",
+      "accuracy": 0.12999999523162842
+    },
+    {
+      "class_name": "Maine Coon",
+      "accuracy": 0.3499999940395355
+    },
+    {
+      "class_name": "Miniature Pinscher",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "Newfoundland",
+      "accuracy": 0.25
+    },
+    {
+      "class_name": "Persian",
+      "accuracy": 0.07000000029802322
+    },
+    {
+      "class_name": "Pomeranian",
+      "accuracy": 0.09000000357627869
+    },
+    {
+      "class_name": "Pug",
+      "accuracy": 0.019999999552965164
+    },
+    {
+      "class_name": "Ragdoll",
+      "accuracy": 0.07000000029802322
+    },
+    {
+      "class_name": "Russian Blue",
+      "accuracy": 0.07000000029802322
+    },
+    {
+      "class_name": "Saint Bernard",
+      "accuracy": 0.4000000059604645
+    },
+    {
+      "class_name": "Samoyed",
+      "accuracy": 0.3199999928474426
+    },
+    {
+      "class_name": "Scottish Terrier",
+      "accuracy": 0.1111111119389534
+    },
+    {
+      "class_name": "Shiba Inu",
+      "accuracy": 0.029999999329447746
+    },
+    {
+      "class_name": "Siamese",
+      "accuracy": 0.0
+    },
+    {
+      "class_name": "Sphynx",
+      "accuracy": 0.029999999329447746
+    },
+    {
+      "class_name": "Staffordshire Bull Terrier",
+      "accuracy": 0.12359550595283508
+    },
+    {
+      "class_name": "Wheaten Terrier",
+      "accuracy": 0.15000000596046448
+    },
+    {
+      "class_name": "Yorkshire Terrier",
+      "accuracy": 0.23999999463558197
+    }
+  ]
+}
